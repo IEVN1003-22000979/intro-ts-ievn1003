@@ -1,5 +1,5 @@
 
-import { Producto, calcularISV2 } from "./05-desestructura-funciones";
+import { type Producto, calcularISV2 } from "./05-desestructura-funciones";
 
 const carrito:Producto[]=[
     {nombre: 'Iphone 14', precio: 1500},
